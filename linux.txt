@@ -8,4 +8,5 @@ mkdir logs && touch logs/app.log
 Q3
 ls /etc>list_etc.txt
 
-
+Q4
+חץ אחד דורס כל חומר קיים בקובץ שני חיצים מוסיפים את התוכן לסוף הקובץ
